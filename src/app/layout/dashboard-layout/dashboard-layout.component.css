@@ -1,0 +1,50 @@
+:host {
+  display: block;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+
+@media (max-width: 768px) {
+  .sidebar {
+    position: fixed;
+    z-index: 20;
+    height: 100vh;
+    left: 0;
+    top: 0;
+  }
+
+  .content {
+    margin-left: 84px;
+  }
+
+  .sidebar:not(.collapsed) + .content {
+    margin-left: 240px;
+  }
+
+  .topbar {
+    padding: 16px;
+  }
+
+  .main {
+    padding: 16px;
+  }
+}

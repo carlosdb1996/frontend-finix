@@ -1,0 +1,12 @@
+<div class="layout">
+ <app-sidebar
+  [collapsed]="sidebarCollapsed"
+  (toggle)="toggleSidebar()">
+</app-sidebar>
+
+  <div class="content" [class.expanded]="sidebarCollapsed">
+   <app-topbar></app-topbar>
+
+   <app-dashboard-page></app-dashboard-page>
+  </div>
+</div>
